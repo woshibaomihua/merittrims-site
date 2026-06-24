@@ -1,0 +1,10 @@
+<svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="SGS / BV FACTORY AUDIT">
+<circle cx="75" cy="75" r="72" fill="none" stroke="#B08D3E" stroke-width="1.5" opacity="0.5"/>
+<circle cx="75" cy="75" r="62" fill="none" stroke="#B08D3E" stroke-width="0.8" opacity="0.35"/>
+
+<circle cx="68" cy="56" r="22" fill="none" stroke="#283A52" stroke-width="2.6"/>
+<line x1="84" y1="72" x2="98" y2="86" stroke="#283A52" stroke-width="4" stroke-linecap="round"/>
+<path d="M60 56 L66 62 L78 49" fill="none" stroke="#B08D3E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="75" y="118" text-anchor="middle" fill="#283A52" font-family="IBM Plex Sans,sans-serif" font-size="15" font-weight="700">SGS / BV</text>
+<text x="75" y="133" text-anchor="middle" fill="#B08D3E" font-family="IBM Plex Mono,monospace" font-size="7.5" letter-spacing="1">FACTORY AUDIT</text>
+</svg>

@@ -1,0 +1,34 @@
+<svg viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EMBOSSED BLAZER BUTTON technical drawing">
+<defs>
+<radialGradient id="brassG" cx="38%" cy="34%" r="72%">
+<stop offset="0%" stop-color="#F0DDAA"/><stop offset="42%" stop-color="#C9A961"/>
+<stop offset="78%" stop-color="#B08D3E"/><stop offset="100%" stop-color="#7A5E26"/>
+</radialGradient>
+<radialGradient id="steelG" cx="38%" cy="34%" r="72%">
+<stop offset="0%" stop-color="#F4F5F7"/><stop offset="50%" stop-color="#C4CBD4"/>
+<stop offset="100%" stop-color="#7E8896"/></radialGradient>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+<circle cx="1" cy="1" r="1" fill="#283A52" opacity="0.06"/></pattern>
+</defs>
+<rect width="600" height="600" fill="#FBFBF9"/>
+<rect width="600" height="600" fill="url(#grid)"/>
+<rect x="14" y="14" width="572" height="572" fill="none" stroke="#C9C3B4" stroke-width="1.2"/>
+<rect x="14" y="14" width="572" height="34" fill="#283A52"/>
+<text x="30" y="36" fill="#fff" font-family="IBM Plex Mono, monospace" font-size="13" letter-spacing="1.5">EMBOSSED BLAZER BUTTON</text>
+<text x="570" y="36" text-anchor="end" fill="#C9A961" font-family="IBM Plex Mono, monospace" font-size="11">METAL · shank</text>
+<circle cx="300" cy="254" r="110" fill="url(#brassG)" stroke="#283A52" stroke-width="2"/><circle cx="300" cy="254" r="88" fill="none" stroke="#283A52" stroke-width="1.2" opacity="0.5"/><path d="M286 370 q14 26 28 0" fill="none" stroke="#283A52" stroke-width="3"/><line x1="300" y1="382" x2="400" y2="422" stroke="#283A52" stroke-width="0.8"/>
+<circle cx="300" cy="382" r="2.2" fill="#B08D3E"/>
+<text x="406" y="426" text-anchor="start" fill="#283A52" font-family="IBM Plex Mono, monospace" font-size="10.5">metal shank</text><line x1="190" y1="422" x2="410" y2="422" stroke="#B08D3E" stroke-width="1"/>
+<line x1="190" y1="417" x2="190" y2="427" stroke="#B08D3E" stroke-width="1"/>
+<line x1="410" y1="417" x2="410" y2="427" stroke="#B08D3E" stroke-width="1"/>
+<rect x="274.0" y="412" width="52" height="16" fill="#FBFBF9"/>
+<text x="300.0" y="424" text-anchor="middle" fill="#B08D3E" font-family="IBM Plex Mono, monospace" font-size="11">Ø D mm</text><line x1="14" y1="522" x2="586" y2="522" stroke="#C9C3B4" stroke-width="1.2"/><line x1="14.0" y1="522" x2="14.0" y2="586" stroke="#C9C3B4" stroke-width="1"/>
+<text x="26.0" y="544" fill="#8A8575" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1">MATERIAL</text>
+<text x="26.0" y="566" fill="#283A52" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">Zinc alloy</text><line x1="157.0" y1="522" x2="157.0" y2="586" stroke="#C9C3B4" stroke-width="1"/>
+<text x="169.0" y="544" fill="#8A8575" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1">SIZE</text>
+<text x="169.0" y="566" fill="#283A52" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">15–25 mm</text><line x1="300.0" y1="522" x2="300.0" y2="586" stroke="#C9C3B4" stroke-width="1"/>
+<text x="312.0" y="544" fill="#8A8575" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1">LOGO</text>
+<text x="312.0" y="566" fill="#283A52" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">Emboss</text><line x1="443.0" y1="522" x2="443.0" y2="586" stroke="#C9C3B4" stroke-width="1"/>
+<text x="455.0" y="544" fill="#8A8575" font-family="IBM Plex Mono, monospace" font-size="9" letter-spacing="1">PLATE</text>
+<text x="455.0" y="566" fill="#283A52" font-family="IBM Plex Sans, sans-serif" font-size="13" font-weight="600">10+</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="REACH NICKEL-FREE">
+<circle cx="75" cy="75" r="72" fill="none" stroke="#B08D3E" stroke-width="1.5" opacity="0.5"/>
+<circle cx="75" cy="75" r="62" fill="none" stroke="#B08D3E" stroke-width="0.8" opacity="0.35"/>
+
+<circle cx="75" cy="48" r="9" fill="#283A52"/>
+<circle cx="55" cy="70" r="7" fill="none" stroke="#283A52" stroke-width="2.4"/>
+<circle cx="95" cy="70" r="7" fill="none" stroke="#283A52" stroke-width="2.4"/>
+<circle cx="75" cy="82" r="7" fill="#C9A961"/>
+<line x1="69" y1="54" x2="59" y2="64" stroke="#283A52" stroke-width="2"/>
+<line x1="81" y1="54" x2="91" y2="64" stroke="#283A52" stroke-width="2"/>
+<line x1="75" y1="57" x2="75" y2="75" stroke="#283A52" stroke-width="2"/>
+<text x="75" y="118" text-anchor="middle" fill="#283A52" font-family="IBM Plex Sans,sans-serif" font-size="15" font-weight="700">REACH</text>
+<text x="75" y="133" text-anchor="middle" fill="#B08D3E" font-family="IBM Plex Mono,monospace" font-size="7.5" letter-spacing="1">NICKEL-FREE</text>
+</svg>
